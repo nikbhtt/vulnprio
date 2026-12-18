@@ -1,0 +1,14 @@
+Plugin ID,CVE,CVSS v3.0 Base Score,Risk,Host,Protocol,Port,Name,Solution
+19506,,,None,10.0.1.10,tcp,0,Nessus Scan Information,
+153584,CVE-2021-41773,7.5,High,10.0.1.10,tcp,443,Apache 2.4.49 Path Traversal,Upgrade to Apache HTTP Server 2.4.51 or later.
+104743,,5.3,Medium,10.0.1.10,tcp,443,TLS Version 1.0 Protocol Detection,Enable TLS 1.2 and 1.3 only.
+19506,,,None,10.0.2.20,tcp,0,Nessus Scan Information,
+156014,CVE-2021-44228,10.0,Critical,10.0.2.20,tcp,8443,Apache Log4j < 2.15.0 Remote Code Execution,Upgrade to Apache Log4j 2.17.1 or later.
+156014,CVE-2021-45046,9.0,Critical,10.0.2.20,tcp,8443,Apache Log4j < 2.15.0 Remote Code Execution,Upgrade to Apache Log4j 2.17.1 or later.
+187315,CVE-2023-48795,5.9,Medium,10.0.2.20,tcp,22,SSH Terrapin Prefix Truncation Weakness,Upgrade OpenSSH and disable ChaCha20-Poly1305 and EtM MAC modes.
+19506,,,None,10.0.3.5,tcp,0,Nessus Scan Information,
+189463,CVE-2024-23897,9.8,Critical,10.0.3.5,tcp,8080,Jenkins CLI Arbitrary File Read,"Upgrade Jenkins to 2.442 or LTS 2.426.3, or disable the CLI."
+19506,,,None,10.0.9.40,tcp,0,Nessus Scan Information,
+41028,,7.5,High,10.0.9.40,udp,161,SNMP Agent Default Community Name (public),Change or disable the default SNMP community string.
+19506,,,None,10.0.4.77,tcp,0,Nessus Scan Information,
+57608,,5.3,Medium,10.0.4.77,tcp,445,SMB Signing not required,Require SMB message signing.

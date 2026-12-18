@@ -1,0 +1,66 @@
+{
+  "SchemaVersion": 2,
+  "ArtifactName": "registry.example.in/payments-api:1.8.3",
+  "ArtifactType": "container_image",
+  "Results": [
+    {
+      "Target": "app/payments-api.jar",
+      "Class": "lang-pkgs",
+      "Type": "jar",
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2021-44228",
+          "PkgName": "org.apache.logging.log4j:log4j-core",
+          "InstalledVersion": "2.14.1",
+          "FixedVersion": "2.15.0",
+          "Severity": "CRITICAL",
+          "Title": "Log4j JNDI lookup remote code execution",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 10.0
+            }
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2023-44487",
+          "PkgName": "io.netty:netty-codec-http2",
+          "InstalledVersion": "4.1.86.Final",
+          "FixedVersion": "4.1.100.Final",
+          "Severity": "HIGH",
+          "Title": "HTTP/2 Rapid Reset denial of service",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-36518",
+          "PkgName": "com.fasterxml.jackson.core:jackson-databind",
+          "InstalledVersion": "2.12.5",
+          "FixedVersion": "2.12.6.1",
+          "Severity": "HIGH",
+          "Title": "jackson-databind deep nesting denial of service",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 7.5
+            }
+          }
+        },
+        {
+          "VulnerabilityID": "CVE-2020-8908",
+          "PkgName": "com.google.guava:guava",
+          "InstalledVersion": "30.1-jre",
+          "FixedVersion": "32.0.0-android",
+          "Severity": "LOW",
+          "Title": "Guava temp directory permissions",
+          "CVSS": {
+            "nvd": {
+              "V3Score": 3.3
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

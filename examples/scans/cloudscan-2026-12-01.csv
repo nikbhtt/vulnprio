@@ -1,0 +1,2 @@
+host,cve,check_id,cvss,severity,title,port,scanner
+shop.example.in,CVE-2021-41773,,7.5,high,Apache HTTP Server path traversal and file disclosure,443/tcp,cloud-scanner

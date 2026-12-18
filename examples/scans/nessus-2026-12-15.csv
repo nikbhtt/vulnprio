@@ -1,0 +1,11 @@
+Plugin ID,CVE,CVSS v3.0 Base Score,Risk,Host,Protocol,Port,Name,Solution
+19506,,,None,10.0.1.10,tcp,0,Nessus Scan Information,
+104743,,5.3,Medium,10.0.1.10,tcp,443,TLS Version 1.0 Protocol Detection,Enable TLS 1.2 and 1.3 only.
+171079,CVE-2023-0286,7.4,High,10.0.1.10,tcp,443,OpenSSL 3.0.x < 3.0.8 X.400 Type Confusion,Upgrade OpenSSL to 3.0.8 or later.
+19506,,,None,10.0.2.20,tcp,0,Nessus Scan Information,
+156014,CVE-2021-44228,10.0,Critical,10.0.2.20,tcp,8443,Apache Log4j < 2.15.0 Remote Code Execution,Upgrade to Apache Log4j 2.17.1 or later.
+156014,CVE-2021-45046,9.0,Critical,10.0.2.20,tcp,8443,Apache Log4j < 2.15.0 Remote Code Execution,Upgrade to Apache Log4j 2.17.1 or later.
+187315,CVE-2023-48795,5.9,Medium,10.0.2.20,tcp,22,SSH Terrapin Prefix Truncation Weakness,Upgrade OpenSSH and disable ChaCha20-Poly1305 and EtM MAC modes.
+19506,,,None,10.0.3.5,tcp,0,Nessus Scan Information,
+19506,,,None,10.0.4.77,tcp,0,Nessus Scan Information,
+57608,,5.3,Medium,10.0.4.77,tcp,445,SMB Signing not required,Require SMB message signing.
