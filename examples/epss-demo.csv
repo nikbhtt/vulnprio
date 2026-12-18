@@ -1,0 +1,12 @@
+#model_version:demo,score_date:2026-12-01 (illustrative values for the demo, not real EPSS scores)
+cve,epss,percentile
+CVE-2021-44228,0.97,0.999
+CVE-2021-41773,0.94,0.998
+CVE-2022-22965,0.95,0.998
+CVE-2024-23897,0.93,0.997
+CVE-2023-44487,0.81,0.99
+CVE-2022-42889,0.62,0.975
+CVE-2023-48795,0.03,0.7
+CVE-2023-0286,0.01,0.6
+CVE-2020-36518,0.004,0.4
+CVE-2020-8908,0.001,0.2
