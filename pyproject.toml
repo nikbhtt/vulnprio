@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vulnprio"
+version = "0.1.0"
+description = "Merge vulnerability scanner exports, rank findings by real risk (CVSS, CISA KEV, EPSS, asset criticality) and track remediation SLAs"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+vulnprio = "vulnprio.cli:main"
+
+[tool.setuptools]
+packages = ["vulnprio"]
